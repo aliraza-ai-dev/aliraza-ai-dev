@@ -1,53 +1,47 @@
-<h1 align="center">Hi 👋, I'm Ali Raza</h1>
-<h3 align="center">Software Engineer | Python Developer | Backend APIs | Web Development | Data Engineering | AI & Automation</h3>
+# Ali Raza
 
----
+**AI/ML Engineer · Applied Machine Learning · NLP & Retrieval**
 
-### 🚀 About Me
-I am a Software Engineer with strong experience in Python backend development, API engineering, web development, SQL/Oracle databases, data automation, and AI-based applications.  
-I love building scalable systems, solving complex problems, and creating clean, maintainable code.
+[Portfolio](https://alirazaml.me) · [LinkedIn](https://www.linkedin.com/in/aliraza-ai-dev/) · [alirazaaimlengineer@gmail.com](mailto:alirazaaimlengineer@gmail.com)
 
----
+Based in Pakistan · Open to AI/ML engineering roles in Pakistan, Saudi Arabia and Qatar
 
-### 🔧 Tech Stack
+I build machine learning systems that help teams decide which customers to contact, how much stock to order and where to find evidence in a contract. My background in Python backend development and SQL helps me turn experiments into APIs and interactive tools.
 
-**Languages & Frameworks:**  
-- Python · FastAPI · Flask · JavaScript · HTML · CSS · .NET  
-- SQL · Oracle · MySQL  
+## Featured work
 
-**Data & AI:**  
-- Pandas · NumPy · Scikit-learn · Jupyter  
-- ETL Pipelines · Automation Scripts  
+### [CiteLane](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence/CiteLane) · Contract research with local RAG
 
-**Tools:**  
-- Git · GitHub · Postman · VS Code · Docker (basic)
+I built a retrieval pipeline over **2,788 excerpts from 432 contracts**. It sends up to three passages to a local language model and withholds the draft if any cited passage ID or quotation fails validation.
 
----
+The expected topic appeared in the retrieved context in **85.21% of 2,292 benchmark trials**. This measures retrieval coverage. Generated answers still need human review.
 
-### 📌 Featured Projects (Coming Soon)
+[Explore the four contract intelligence projects](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence) · [Inspect the citation checks](https://github.com/aliraza-ai-dev/ali-raza-portfolio/blob/main/contract-intelligence/CiteLane/rag.py)
 
-- 🔹 **FastAPI Backend API** – JWT auth, CRUD, database integration  
-- 🔹 **Machine Learning Model** – Data cleaning, training, evaluation  
-- 🔹 **Data Pipeline (ETL)** – Automated data extraction & processing  
-- 🔹 **SQL Database Project** – Schema design, queries, stored procedures  
-- 🔹 **Python Automation Script** – Scraping, reporting, or task automation  
+### [RetainIQ](https://github.com/aliraza-ai-dev/retainiq) · Telecom churn prediction
 
-> I will be actively uploading my professional projects here over the next few days.
+If a retention team can contact only 100 customers, who should it call? On 628 held-out accounts, my random forest ranked **75 of 98 customers who churned** in the top 100. A rule targeting the least frequent callers found 42.
 
----
+[View the notebook](https://github.com/aliraza-ai-dev/retainiq/blob/main/RetainIQ.ipynb)
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aliraza-ai-dev&show_icons=true&theme=dark" />
-</p>
+### [StockSense](https://github.com/aliraza-ai-dev/stocksense) · Retail forecasting and replenishment
 
----
+I compared four forecasting methods across ten UK retail products. ARIMA had the lowest 30-day forecast error but tended to underestimate sales. Adding a 20% stock buffer reduced **simulated inventory mismatch cost by 28.45%** on held-out periods under the study’s cost assumptions.
 
-### 📫 Contact Me
-- 🌐 Website: https://digitalbhera.net  
-- 💼 LinkedIn: https://www.linkedin.com/in/aliraza-ai-dev/  
-- 📧 Email: anasali7061@gmail.com
+### [FraudLens](https://github.com/aliraza-ai-dev/fraudlens) · Payment fraud detection
 
----
+I tested transaction rankings against a daily limit of 20 manual reviews. Across ten test days of synthetic wallet payments, **XGBoost flagged 86 fraudulent transactions** compared with 33 for a rule that prioritized the largest payments.
 
-⭐ **Thanks for visiting my GitHub profile!**
+## Technical toolkit
+
+| Area | Tools and methods |
+| --- | --- |
+| Machine learning | Python, scikit-learn, XGBoost, classification, regression, clustering, time-series forecasting |
+| NLP and retrieval | TF-IDF, BM25, latent semantic analysis, cosine similarity, RAG, Ollama |
+| Data engineering | SQL, Oracle, MySQL, SQLite, pandas, NumPy, ETL pipelines |
+| Software engineering | FastAPI, Flask, REST APIs, automated testing, Git, Docker basics |
+
+## More projects
+
+- [PumpWatch](https://github.com/aliraza-ai-dev/pumpwatch) — Investigating why a classifier with perfect ranking still missed 107 weak leaks under a different operating condition.
+- [RepoPulse](https://github.com/aliraza-ai-dev/repopulse) — Estimating time to first external review from 3,688 public scikit-learn pull requests.
