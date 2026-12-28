@@ -1,38 +1,47 @@
-# Ali Raza
+# Ali Raza · AI/ML Engineer
 
-**AI/ML Engineer · Applied Machine Learning · NLP & Retrieval**
+I build Python applications for document search, fraud detection and demand forecasting. My work starts with a decision a team needs to make and a baseline the model has to beat.
 
+**Open to AI/ML roles in Pakistan, Saudi Arabia and Qatar**  
 [Portfolio](https://alirazaml.me) · [LinkedIn](https://www.linkedin.com/in/aliraza-ai-dev/) · [alirazaaimlengineer@gmail.com](mailto:alirazaaimlengineer@gmail.com)
 
-Based in Pakistan · Open to AI/ML engineering roles in Pakistan, Saudi Arabia and Qatar
+`Python` `SQL` `scikit-learn` `XGBoost` `FastAPI` `NLP` `RAG`
 
-I build machine learning systems that help teams decide which customers to contact, how much stock to order and where to find evidence in a contract. My background in Python backend development and SQL helps me turn experiments into APIs and interactive tools.
+## Selected projects
 
-## Featured work
+| Project | Decision | Result |
+| --- | --- | --- |
+| [RetainIQ](https://github.com/aliraza-ai-dev/retainiq) | Which 100 telecom customers should the team contact? | A random forest identified **75 of 98 churners** in 628 held-out accounts. A low-usage rule found 42. |
+| [FraudLens](https://github.com/aliraza-ai-dev/fraudlens) | Which 20 payments should analysts review each day? | XGBoost caught **86 frauds vs. 33** for the largest-payment rule over ten days of synthetic transactions. |
+| [StockSense](https://github.com/aliraza-ai-dev/stocksense) | How much extra inventory should a retailer carry? | A 20% buffer reduced **simulated mismatch cost by 28.45%** on held-out periods across ten UK products. |
+| [PumpWatch](https://github.com/aliraza-ai-dev/pumpwatch) | Does a leak detector work under different operating conditions? | Despite perfect ranking, the selected threshold **missed 107 weak leaks** on the test rig. |
+| [RepoPulse](https://github.com/aliraza-ai-dev/repopulse) | How long might a pull request wait for its first external review? | Evaluated review-time predictions using opening metadata from **3,688 scikit-learn pull requests**. |
 
-### [CiteLane](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence/CiteLane) · Contract research with local RAG
+## [CiteLane](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence/CiteLane) · Contract research with local RAG
 
-I built a retrieval pipeline over **2,788 excerpts from 432 contracts**. It sends up to three passages to a local language model and withholds the draft if any cited passage ID or quotation fails validation.
+I built a pipeline that retrieves evidence from **2,788 excerpts across 432 contracts**. It withholds a draft if a citation points outside the retrieved passages or a quotation does not match the source.
 
-The expected topic appeared in the retrieved context in **85.21% of 2,292 benchmark trials**. This measures retrieval coverage. Generated answers still need human review.
+```mermaid
+flowchart LR
+  A[Question + contract] --> B[Retrieve up to 3 passages]
+  B --> C[Local LLM]
+  C --> D{Quotes match?}
+  D -->|Yes| E[Human review]
+  D -->|No| F[Withhold draft]
+```
 
-[Explore the four contract intelligence projects](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence) · [Inspect the citation checks](https://github.com/aliraza-ai-dev/ali-raza-portfolio/blob/main/contract-intelligence/CiteLane/rag.py)
+The expected topic appeared in **85.21% of 2,292 retrieval trials**. Generated answer quality still needs independent evaluation.
 
-### [RetainIQ](https://github.com/aliraza-ai-dev/retainiq) · Telecom churn prediction
+[Explore the four NLP projects](https://github.com/aliraza-ai-dev/ali-raza-portfolio/tree/main/contract-intelligence) · [Review the citation checks](https://github.com/aliraza-ai-dev/ali-raza-portfolio/blob/main/contract-intelligence/CiteLane/rag.py)
 
-If a retention team can contact only 100 customers, who should it call? On 628 held-out accounts, my random forest ranked **75 of 98 customers who churned** in the top 100. A rule targeting the least frequent callers found 42.
+## Dashboard previews
 
-[View the notebook](https://github.com/aliraza-ai-dev/retainiq/blob/main/RetainIQ.ipynb)
+| [RetainIQ · Outreach prioritization](https://github.com/aliraza-ai-dev/retainiq) | [StockSense · Replenishment planning](https://github.com/aliraza-ai-dev/stocksense) |
+| --- | --- |
+| [![RetainIQ dashboard](https://raw.githubusercontent.com/aliraza-ai-dev/retainiq/main/preview.png)](https://github.com/aliraza-ai-dev/retainiq) | [![StockSense dashboard](https://raw.githubusercontent.com/aliraza-ai-dev/stocksense/main/preview.png)](https://github.com/aliraza-ai-dev/stocksense) |
 
-### [StockSense](https://github.com/aliraza-ai-dev/stocksense) · Retail forecasting and replenishment
-
-I compared four forecasting methods across ten UK retail products. ARIMA had the lowest 30-day forecast error but tended to underestimate sales. Adding a 20% stock buffer reduced **simulated inventory mismatch cost by 28.45%** on held-out periods under the study’s cost assumptions.
-
-### [FraudLens](https://github.com/aliraza-ai-dev/fraudlens) · Payment fraud detection
-
-I tested transaction rankings against a daily limit of 20 manual reviews. Across ten test days of synthetic wallet payments, **XGBoost flagged 86 fraudulent transactions** compared with 33 for a rule that prioritized the largest payments.
-
-## Technical toolkit
+<details>
+<summary><strong>Technical toolkit</strong></summary>
 
 | Area | Tools and methods |
 | --- | --- |
@@ -41,7 +50,4 @@ I tested transaction rankings against a daily limit of 20 manual reviews. Across
 | Data engineering | SQL, Oracle, MySQL, SQLite, pandas, NumPy, ETL pipelines |
 | Software engineering | FastAPI, Flask, REST APIs, automated testing, Git, Docker basics |
 
-## More projects
-
-- [PumpWatch](https://github.com/aliraza-ai-dev/pumpwatch) — Investigating why a classifier with perfect ranking still missed 107 weak leaks under a different operating condition.
-- [RepoPulse](https://github.com/aliraza-ai-dev/repopulse) — Estimating time to first external review from 3,688 public scikit-learn pull requests.
+</details>
