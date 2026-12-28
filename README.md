@@ -19,7 +19,7 @@ I build Python applications for document search, fraud detection and demand fore
 | ML operations and payments | [DriftGuard](https://github.com/aliraza-ai-dev/driftguard) · [ClearRoute](https://github.com/aliraza-ai-dev/clearroute-finops-engine) |
 | Energy and logistics | [Well production](https://github.com/aliraza-ai-dev/well-production-opex-workbench) · [Grid load](https://github.com/aliraza-ai-dev/energy-grid-load-risk-workbench) · [Terminal operations](https://github.com/aliraza-ai-dev/terminal-throughput-demurrage-workbench) · [Freight](https://github.com/aliraza-ai-dev/global-logistics-delay-workbench) · [Inventory](https://github.com/aliraza-ai-dev/inventory-stockout-risk-workbench) |
 | Business and healthcare analytics | [Credit risk](https://github.com/aliraza-ai-dev/credit-risk-stress-workbench) · [ICU capacity](https://github.com/aliraza-ai-dev/healthcare-icu-capacity-workbench) · [SaaS](https://github.com/aliraza-ai-dev/saas-revenue-churn-workbench) · [E-commerce](https://github.com/aliraza-ai-dev/ecommerce-fraud-returns-workbench) · [Customer LTV](https://github.com/aliraza-ai-dev/customer-ltv-churn-workbench) · [Data Analyzer](https://github.com/aliraza-ai-dev/digital-bhera-ai-data-analyzer) |
-| Mobile applications | [Aura AI](https://github.com/aliraza-ai-dev/aura-ai) · [InsightBoard](https://github.com/aliraza-ai-dev/insightboard) · [Noor](https://github.com/aliraza-ai-dev/noor-app) · [FitGenius](https://github.com/aliraza-ai-dev/fitgenius) |
+| Mobile applications | [Aura AI](https://github.com/aliraza-ai-dev/aura-ai) · [InsightBoard](https://github.com/aliraza-ai-dev/insightboard) · [FitGenius](https://github.com/aliraza-ai-dev/fitgenius) |
 
 </details>
 
